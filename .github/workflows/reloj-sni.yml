@@ -2,7 +2,7 @@
 # del 12 nov (GitHub atrasa o se salta los cron cuando hay mucha carga), y la página se quedó con la cota de las 16:36.
 # Este reloj vigila cada 5 min el último cambio de datos.json en luiscampozano/simulador-mazar (el robot de Mazar) y,
 # apenas cambia, dispara la actualización del SNI. Si en 70 min no hubo cambio, la dispara igual. Bucle de ~5 h 40 min;
-# el cron solo lo reanima si se cae. Repositorio público: no gasta minutos de Actions.
+# pide su propio relevo ~25 min antes de terminar; el cron y el vigilante lo reaniman si se cae. Repositorio público: no gasta minutos de Actions.
 name: Reloj del SNI (sigue al robot de Mazar)
 on:
   schedule:
@@ -20,10 +20,15 @@ jobs:
         run: |
           ultimo() { gh api "repos/luiscampozano/simulador-mazar/commits?path=datos.json&per_page=1" -q '.[0].sha' 2>/dev/null || echo ""; }
           disparar() { gh api -X POST "repos/${{ github.repository }}/actions/workflows/actualizar_diario.yml/dispatches" -f ref=main && echo "SNI disparado $(date -u +%H:%M) UTC ($1)"; ult_disparo=$(date +%s); }
-          fin=$(( $(date +%s) + 340*60 )); visto=$(ultimo); ult_disparo=$(date +%s)
+          fin=$(( $(date +%s) + 340*60 )); visto=$(ultimo); ult_disparo=$(date +%s); relevo=0
           echo "Mazar al empezar: $visto"
           while [ $(date +%s) -lt $fin ]; do
             sleep 300
+            # Luis 29 nov: faltando ~25 min pide su relevo (queda en cola por la concurrencia y arranca al terminar este).
+            # Para DETENER la cadena: deshabilitar el workflow (cancelar una corrida no basta si ya pidió su relevo).
+            if [ $relevo = 0 ] && [ $(( fin - $(date +%s) )) -lt 1500 ]; then
+              timeout 30 gh api -X POST "repos/${{ github.repository }}/actions/workflows/reloj-sni.yml/dispatches" -f ref=main && relevo=1 && echo "relevo pedido $(date -u +%H:%M) UTC" || echo "::warning::no se pudo pedir el relevo"
+            fi
             s=$(ultimo)
             if [ -n "$s" ] && [ "$s" != "$visto" ]; then
               sleep 60   # que GitHub Pages termine de publicar el dato nuevo
@@ -32,3 +37,5 @@ jobs:
               disparar "70 min sin cambios; actualización igual"
             fi
           done
+          # Respaldo: si por algo no se pidió el relevo dentro del bucle, se pide al salir.
+          if [ $relevo = 0 ]; then timeout 30 gh api -X POST "repos/${{ github.repository }}/actions/workflows/reloj-sni.yml/dispatches" -f ref=main && echo "relevo pedido al salir" || echo "::warning::no se pudo pedir el relevo"; fi
