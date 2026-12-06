@@ -1,12 +1,12 @@
 {
-  "fecha_reporte": "DOMINGO 06 DIC 2026 (12h19)",
+  "fecha_reporte": "DOMINGO 06 DIC 2026 (13h05)",
   "cota_mazar": 2121.05,
   "caida_24h": 2.26,
   "caudal_mazar": 113.0,
-  "caudal_coca": 206.0,
+  "caudal_coca": 204.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 33.0,
-  "demanda_base_mw": 3855,
+  "demanda_base_mw": 3865,
   "cortes_mw": 0,
   "cota_amaluza": 1974.77,
   "cota_sopladora": 1315.0,
@@ -14,12 +14,12 @@
   "paute_7d_mw": 399,
   "fisica_periodo": "2026-11-26 a 2026-12-05",
   "hm3_por_metro": 5.08,
-  "demanda_atendida_mw": 4052,
-  "coca_codo_mw": 1030,
+  "demanda_atendida_mw": 4029,
+  "coca_codo_mw": 1020,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1080,
-  "otras_hidro_mw": 1650,
-  "generacion_firme_mw": 2730,
+  "otras_hidro_mw": 1660,
+  "generacion_firme_mw": 2740,
   "cenace_ok": true,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-06T12:12-05:00",
+    "datos_de": "2026-12-06T12:57-05:00",
     "cota_hora": "2026-12-06T12:00:00-05:00"
   },
   "modelo": {
@@ -486,22 +486,22 @@
       "deriva_dia": -0.0266,
       "deriva_observada": -0.0393,
       "dias": 21,
-      "casos": 1687,
+      "casos": 1691,
       "error_glofas": {
         "1": {
-          "n": 592,
-          "error_medio": 36.8,
-          "sesgo": 2.4
+          "n": 594,
+          "error_medio": 36.9,
+          "sesgo": 2.6
         },
         "2": {
-          "n": 563,
-          "error_medio": 43.3,
-          "sesgo": 5.5
+          "n": 564,
+          "error_medio": 43.2,
+          "sesgo": 5.6
         },
         "3": {
-          "n": 532,
-          "error_medio": 51.6,
-          "sesgo": 6.2
+          "n": 533,
+          "error_medio": 51.7,
+          "sesgo": 6.4
         }
       },
       "nota": "el Coca real va -3.9 %/día frente a GloFAS; se corrige -2.7 %/día (con 21 días)"
@@ -696,20 +696,20 @@
       0.7312
     ],
     "coca_rio": {
-      "q24": 254.2,
-      "mw24": 1074,
+      "q24": 251.2,
+      "mw24": 1064,
       "k": 5.25,
       "e": 21.0,
       "tope": 1200.0,
       "ahora": 183.0,
-      "q72": 221.5,
+      "q72": 221.0,
       "mediana7": 195.0,
       "crecida": false,
       "mw_1d": 804,
       "mw_3d": 893,
       "mw_7d": 798,
       "q_dias": [
-        254.2,
+        251.2,
         174.2,
         173.2,
         191.1,
@@ -745,10 +745,10 @@
     "serie_fecha": "2026-12-06",
     "ccs_paro": {
       "dia": "2026-12-06",
-      "horas": 12.5,
-      "real_mw": 796,
-      "posible_mw": 1030,
-      "fraccion": 0.773,
+      "horas": 13.0,
+      "real_mw": 809,
+      "posible_mw": 1020,
+      "fraccion": 0.793,
       "paro": false
     },
     "ccs_crecida": {
@@ -790,7 +790,7 @@
       "previsto": []
     },
     "otrasRios": {
-      "frac": 0.414,
+      "frac": 0.411,
       "serie": [
         1.0,
         1.0258,
@@ -875,7 +875,7 @@
         "casos": 203
       },
       "mw_total": 683,
-      "other": 1650
+      "other": 1660
     },
     "otras_sombra": {
       "nueva": 140,
@@ -892,70 +892,70 @@
     },
     "prediccion_foto": {
       "dias_critica": null,
-      "cota_3d": 2126.08,
-      "cota_5d": 2128.88
+      "cota_3d": 2126.05,
+      "cota_5d": 2128.85
     },
     "memoria": [
       -14.48,
-      -16.14,
-      -15.36,
-      -26.43,
-      -30.29,
+      -15.28,
+      -14.45,
+      -26.25,
+      -30.28,
       -34.48,
-      -32.45,
-      -23.24,
-      -14.66,
-      -12.19,
-      -13.39,
-      -15.57,
-      -20.1,
-      -28.22,
-      -30.9,
-      -21.75,
-      -16.78,
-      -15.21,
-      -12.79,
-      -16.91,
-      -12.91,
-      -13.25,
-      -8.18,
-      -9.19,
-      -13.05,
-      -12.56,
-      -19.11,
-      -16.98,
-      -17.55,
-      -10.98,
-      -8.8,
-      -9.02,
-      -8.31,
-      -8.06,
-      -8.97,
-      -9.92,
-      -7.21,
-      -7.1,
-      -8.26,
-      -7.32,
-      -6.85,
-      -8.14,
-      -9.39,
-      -6.43,
-      -6.41,
-      -7.47,
-      -6.29,
-      -6.42,
-      -8.22,
-      -9.77,
-      -5.89,
-      -5.41,
-      -6.5,
-      -5.9,
+      -31.79,
+      -22.4,
+      -13.85,
+      -11.46,
+      -12.67,
+      -14.79,
+      -19.36,
+      -27.38,
+      -30.03,
+      -20.88,
+      -16.05,
+      -14.47,
+      -12.12,
+      -16.05,
+      -12.07,
+      -12.39,
+      -7.45,
+      -8.46,
+      -12.15,
+      -11.72,
+      -18.23,
+      -16.12,
+      -16.68,
+      -10.22,
+      -8.08,
+      -8.29,
+      -7.59,
+      -7.34,
+      -8.28,
+      -9.08,
+      -6.46,
+      -6.44,
+      -7.52,
+      -6.6,
+      -6.12,
+      -7.42,
+      -8.5,
       -5.71,
-      -7.27,
-      -9.07,
-      -4.95,
-      -4.79,
-      -8.1
+      -5.71,
+      -6.68,
+      -5.51,
+      -5.62,
+      -7.4,
+      -8.85,
+      -5.12,
+      -4.68,
+      -5.73,
+      -5.13,
+      -4.93,
+      -6.54,
+      -8.15,
+      -4.19,
+      -4.06,
+      -7.29
     ],
     "memoria_info": {
       "corridas": 48,
@@ -1874,20 +1874,20 @@
       }
     },
     "prediccion": {
-      "dias_zona_2120": 40.0,
+      "dias_zona_2120": 39.9,
       "rango_zona_2120": [
         39.5,
-        44.6
+        44.5
       ],
-      "dias": 58.7,
+      "dias": 58.6,
       "rango": [
-        54.5,
+        54.4,
         null
       ],
       "ritmo_hoy_m_dia": 2.21,
       "numero": {
         "critica": {
-          "dias": 56.1,
+          "dias": 55.8,
           "rango": [
             20.1,
             60.0
@@ -1909,9 +1909,9 @@
         "corregidas_por_cortes": 36,
         "nota": "fecha en que la trayectoria promedio ponderada de las corridas de las últimas 48 h (antigüedad y acierto) cruza la cota; el rango sale de las fechas de cada corrida"
       },
-      "dias_critica": 54.3,
+      "dias_critica": 54.2,
       "rango_critica": [
-        51.7,
+        51.6,
         null
       ],
       "salida_critica": null,
@@ -2314,14 +2314,14 @@
   },
   "hoy_mazar": {
     "qMazar": 113,
-    "qCoca": 206,
+    "qCoca": 204,
     "wPaute": "auto",
     "wCoca": "auto",
-    "dBase": 4050,
+    "dBase": 4060,
     "tCosta": 33.0,
     "cut": 300,
     "imp": 5,
     "therm": 1080,
-    "other": 1650
+    "other": 1660
   }
 }
