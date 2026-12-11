@@ -1,15 +1,15 @@
 {
-  "fecha_reporte": "JUEVES 10 DIC 2026 (23h21)",
+  "fecha_reporte": "VIERNES 11 DIC 2026 (00h31)",
   "cota_mazar": 2127.5,
-  "caida_24h": 0.56,
+  "caida_24h": 0.45,
   "caudal_mazar": 65.0,
   "caudal_coca": 166.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 33.5,
   "demanda_base_mw": 4055,
   "cortes_mw": 0,
-  "cota_amaluza": 1972.43,
-  "cota_sopladora": 1315.56,
+  "cota_amaluza": 1972.25,
+  "cota_sopladora": 1315.87,
   "k_mw_por_m3s": 20.0,
   "paute_7d_mw": 405,
   "fisica_periodo": "2026-11-30 a 2026-12-09",
@@ -20,16 +20,16 @@
   "termica_mw": 1270,
   "otras_hidro_mw": 1700,
   "generacion_firme_mw": 2970,
-  "cenace_ok": true,
+  "cenace_ok": false,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
-    "ultimos_7d": 100,
-    "proximos_7d": 30
+    "ultimos_7d": 91,
+    "proximos_7d": 25
   },
   "lluvia_coca": "auto",
   "lluvia_coca_mm": {
-    "ultimos_7d": 96,
-    "proximos_7d": 104
+    "ultimos_7d": 95,
+    "proximos_7d": 96
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
