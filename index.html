@@ -365,7 +365,7 @@
             <div class="flex justify-between text-[10px] text-slate-400">
               <span>Valle/Media (4.200 MW)</span>
               <span>Demanda Base Hoy (4.455 MW)</span>
-              <span>Pico Récord (5.000 MW)</span>
+              <span>Máximo (5.300 MW)</span>
             </div>
           </div>
 
@@ -876,9 +876,11 @@
       const firmeSeparable = termicaDia != null && otrasDia != null && Math.abs(GENERACION_INTERNA_BASE_SNI - (termicaDia + otrasDia)) < 5;
       const cocaDelDia = DATOS_OFICIALES_DIA.coca_codo_mw && Math.abs(qCoca - DATOS_OFICIALES_DIA.caudal_coca) < 0.6;
       const MOD = DATOS_OFICIALES_DIA.modelo || {};
+      // 11 dic (Luis): si se mueve la barra de cortes, ese valor se aplica todos los días (con "sin días de corte" no movía la curva)
+      const tocoCortes = Math.abs(cortesMW - (+DATOS_OFICIALES_DIA.cortes_mw || 0)) > 2.5;
       const ctxModelo = {
         cota: cotaHoy, inicio: new Date(), diaSemana0: MOD.diaSemana0, amaluzaCota: MOD.amaluzaCota, amaluzaRitmo: MOD.amaluzaRitmo,
-        deltaDia: MOD.deltaDia, cutDias: MOD.cutDias, cutPlan: MOD.cutPlan, ajuste: MOD.ajuste, serieMazar: MOD.serieMazar, serieCoca: MOD.serieCoca, memoria: MOD.memoria, horizonte: 60
+        deltaDia: MOD.deltaDia, cutDias: tocoCortes ? null : MOD.cutDias, cutPlan: tocoCortes ? null : MOD.cutPlan, ajuste: MOD.ajuste, serieMazar: MOD.serieMazar, serieCoca: MOD.serieCoca, memoria: MOD.memoria, horizonte: 60
       };
       function proyectar(importMW, wP, wC, serieM) {
         const R = ModeloMazar.simular({
