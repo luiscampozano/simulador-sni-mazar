@@ -1,5 +1,5 @@
 {
-  "fecha_reporte": "JUEVES 17 DIC 2026 (14h12)",
+  "fecha_reporte": "JUEVES 17 DIC 2026 (14h24)",
   "cota_mazar": 2127.55,
   "caida_24h": -0.19,
   "caudal_mazar": 51.0,
@@ -24,16 +24,16 @@
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
     "ultimos_7d": 32,
-    "proximos_7d": 29
+    "proximos_7d": 50
   },
   "lluvia_coca": "auto",
   "lluvia_coca_mm": {
     "ultimos_7d": 108,
-    "proximos_7d": 82
+    "proximos_7d": 63
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-17T14:04-05:00",
+    "datos_de": "2026-12-17T14:13-05:00",
     "cota_hora": "2026-12-17T12:00:00-05:00"
   },
   "modelo": {
@@ -886,8 +886,8 @@
     "ajuste_info": {
       "factor": 0.8,
       "dias": 10,
-      "casos": 325,
-      "ratio_mediana": 0.487,
+      "casos": 327,
+      "ratio_mediana": 0.494,
       "nota": "la realidad bajó 0.49 veces lo predicho; se corrige 0.800 (con 10 días)"
     },
     "demanda": 4691.2,
