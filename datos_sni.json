@@ -1,5 +1,5 @@
 {
-  "fecha_reporte": "SÁBADO 19 DIC 2026 (03h22)",
+  "fecha_reporte": "SÁBADO 19 DIC 2026 (04h07)",
   "cota_mazar": 2126.51,
   "caida_24h": -0.48,
   "caudal_mazar": 39.0,
@@ -8,19 +8,19 @@
   "temp_costa_c": 33.0,
   "demanda_base_mw": 4235,
   "cortes_mw": 0,
-  "cota_amaluza": 1974.61,
-  "cota_sopladora": 1315.64,
+  "cota_amaluza": 1974.58,
+  "cota_sopladora": 1315.13,
   "k_mw_por_m3s": 13.47,
   "paute_7d_mw": 823,
   "fisica_periodo": "2026-12-09 a 2026-12-18",
   "hm3_por_metro": 6.26,
-  "demanda_atendida_mw": 4263,
+  "demanda_atendida_mw": 4507,
   "coca_codo_mw": 740,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1290,
   "otras_hidro_mw": 1460,
   "generacion_firme_mw": 2750,
-  "cenace_ok": false,
+  "cenace_ok": true,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
     "ultimos_7d": 30,
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-19T03:13-05:00",
+    "datos_de": "2026-12-19T03:58-05:00",
     "cota_hora": "2026-12-19T03:00:00-05:00"
   },
   "modelo": {
@@ -744,11 +744,11 @@
     },
     "serie_fecha": "2026-12-19",
     "ccs_paro": {
-      "dia": "2026-12-18",
-      "horas": 23.5,
-      "real_mw": 764,
+      "dia": "2026-12-19",
+      "horas": 4.0,
+      "real_mw": 610,
       "posible_mw": 740,
-      "fraccion": 1.032,
+      "fraccion": 0.824,
       "paro": false
     },
     "ccs_crecida": {
@@ -886,7 +886,7 @@
     "ajuste_info": {
       "factor": 1.204,
       "dias": 10,
-      "casos": 297,
+      "casos": 299,
       "ratio_mediana": 1.407,
       "nota": "la realidad bajó 1.41 veces lo predicho; se corrige 1.204 (con 10 días)"
     },
