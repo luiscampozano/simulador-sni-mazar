@@ -1,12 +1,12 @@
 {
-  "fecha_reporte": "MARTES 22 DIC 2026 (09h18)",
+  "fecha_reporte": "MARTES 22 DIC 2026 (10h04)",
   "cota_mazar": 2130.29,
   "caida_24h": 1.88,
   "caudal_mazar": 120.0,
   "caudal_coca": 227.0,
   "importacion_colombia_mw": 5,
-  "temp_costa_c": 30.5,
-  "demanda_base_mw": 4542,
+  "temp_costa_c": 29.5,
+  "demanda_base_mw": 4591,
   "cortes_mw": 0,
   "cota_amaluza": 1977.38,
   "cota_sopladora": 1315.3,
@@ -14,7 +14,7 @@
   "paute_7d_mw": 674,
   "fisica_periodo": "2026-12-12 a 2026-12-21",
   "hm3_por_metro": 7.09,
-  "demanda_atendida_mw": 4449,
+  "demanda_atendida_mw": 4467,
   "coca_codo_mw": 1135,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1310,
@@ -24,16 +24,16 @@
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
     "ultimos_7d": 43,
-    "proximos_7d": 63
+    "proximos_7d": 76
   },
   "lluvia_coca": "auto",
   "lluvia_coca_mm": {
     "ultimos_7d": 132,
-    "proximos_7d": 70
+    "proximos_7d": 88
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-22T09:11-05:00",
+    "datos_de": "2026-12-22T09:56-05:00",
     "cota_hora": "2026-12-22T09:00:00-05:00"
   },
   "modelo": {
@@ -486,22 +486,22 @@
       "deriva_dia": -0.007,
       "deriva_observada": -0.0103,
       "dias": 21,
-      "casos": 1723,
+      "casos": 1727,
       "error_glofas": {
         "1": {
-          "n": 603,
-          "error_medio": 102.7,
-          "sesgo": -13.5
+          "n": 604,
+          "error_medio": 102.5,
+          "sesgo": -13.6
         },
         "2": {
-          "n": 575,
-          "error_medio": 116.6,
-          "sesgo": -53.7
+          "n": 576,
+          "error_medio": 116.9,
+          "sesgo": -53.0
         },
         "3": {
-          "n": 545,
-          "error_medio": 133.4,
-          "sesgo": -82.8
+          "n": 547,
+          "error_medio": 134.5,
+          "sesgo": -84.2
         }
       },
       "nota": "el Coca real va -1.0 %/día frente a GloFAS; se corrige -0.7 %/día (con 21 días)"
@@ -696,30 +696,30 @@
       0.8317
     ],
     "coca_rio": {
-      "q24": 631.0,
+      "q24": 635.7,
       "mw24": 1200,
       "k": 5.25,
       "e": 21.0,
       "tope": 1200.0,
-      "ahora": 751.0,
-      "q72": 754.5,
+      "ahora": 748.0,
+      "q72": 754.4,
       "mediana7": 192.0,
       "crecida": false,
       "mw_1d": 1200,
       "mw_3d": 1200,
-      "mw_7d": 1017,
+      "mw_7d": 1016,
       "q_dias": [
-        631.0,
-        506.6,
-        326.3,
-        272.6,
-        241.1,
-        245.3,
-        227.1,
-        214.8,
-        231.7,
-        239.8,
-        284.1,
+        635.7,
+        504.9,
+        325.6,
+        272.1,
+        240.8,
+        244.9,
+        226.8,
+        214.5,
+        231.4,
+        239.4,
+        283.6,
         186.1,
         187.4,
         189.4,
@@ -745,10 +745,10 @@
     "serie_fecha": "2026-12-22",
     "ccs_paro": {
       "dia": "2026-12-22",
-      "horas": 9.5,
-      "real_mw": 1063,
+      "horas": 10.0,
+      "real_mw": 1079,
       "posible_mw": 1135,
-      "fraccion": 0.937,
+      "fraccion": 0.951,
       "paro": false
     },
     "ccs_crecida": {
@@ -2439,8 +2439,8 @@
     "qCoca": 227,
     "wPaute": "auto",
     "wCoca": "auto",
-    "dBase": 4740,
-    "tCosta": 30.5,
+    "dBase": 4790,
+    "tCosta": 29.5,
     "cut": 300,
     "imp": 5,
     "therm": 1310,
