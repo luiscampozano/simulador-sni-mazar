@@ -1,15 +1,15 @@
 {
-  "fecha_reporte": "MIÉRCOLES 23 DIC 2026 (14h04)",
+  "fecha_reporte": "MIÉRCOLES 23 DIC 2026 (14h10)",
   "cota_mazar": 2130.86,
-  "caida_24h": 0.4,
+  "caida_24h": 0.36,
   "caudal_mazar": 73.0,
   "caudal_coca": 228.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 34.0,
   "demanda_base_mw": 4406,
   "cortes_mw": 0,
-  "cota_amaluza": 1979.26,
-  "cota_sopladora": 1315.14,
+  "cota_amaluza": 1979.43,
+  "cota_sopladora": 1315.31,
   "k_mw_por_m3s": 13.94,
   "paute_7d_mw": 592,
   "fisica_periodo": "2026-12-13 a 2026-12-22",
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-23T13:57-05:00",
+    "datos_de": "2026-12-23T14:02-05:00",
     "cota_hora": "2026-12-23T13:00:00-05:00"
   },
   "modelo": {
@@ -745,10 +745,10 @@
     "serie_fecha": "2026-12-23",
     "ccs_paro": {
       "dia": "2026-12-23",
-      "horas": 14.0,
-      "real_mw": 816,
+      "horas": 14.5,
+      "real_mw": 829,
       "posible_mw": 1140,
-      "fraccion": 0.715,
+      "fraccion": 0.727,
       "paro": false
     },
     "ccs_crecida": {
