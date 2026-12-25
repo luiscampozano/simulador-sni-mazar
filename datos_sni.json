@@ -1,25 +1,25 @@
 {
-  "fecha_reporte": "VIERNES 25 DIC 2026 (11h22)",
+  "fecha_reporte": "VIERNES 25 DIC 2026 (12h08)",
   "cota_mazar": 2129.56,
-  "caida_24h": -0.73,
+  "caida_24h": -0.68,
   "caudal_mazar": 54.0,
   "caudal_coca": 224.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 30.5,
-  "demanda_base_mw": 4602,
+  "demanda_base_mw": 4212,
   "cortes_mw": 0,
-  "cota_amaluza": 1985.92,
+  "cota_amaluza": 1985.93,
   "cota_sopladora": 1314.4,
   "k_mw_por_m3s": 11.07,
   "paute_7d_mw": 570,
   "fisica_periodo": "2026-12-15 a 2026-12-24",
   "hm3_por_metro": 6.93,
-  "demanda_atendida_mw": 4285,
+  "demanda_atendida_mw": 4246,
   "coca_codo_mw": 1120,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1280,
-  "otras_hidro_mw": 1740,
-  "generacion_firme_mw": 3020,
+  "otras_hidro_mw": 1350,
+  "generacion_firme_mw": 2630,
   "cenace_ok": true,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-25T11:12-05:00",
+    "datos_de": "2026-12-25T11:58-05:00",
     "cota_hora": "2026-12-25T11:00:00-05:00"
   },
   "modelo": {
@@ -745,10 +745,10 @@
     "serie_fecha": "2026-12-25",
     "ccs_paro": {
       "dia": "2026-12-25",
-      "horas": 11.5,
-      "real_mw": 1060,
+      "horas": 12.0,
+      "real_mw": 1066,
       "posible_mw": 1120,
-      "fraccion": 0.947,
+      "fraccion": 0.951,
       "paro": false
     },
     "ccs_crecida": {
@@ -790,7 +790,7 @@
       "previsto": []
     },
     "otrasRios": {
-      "frac": 0.334,
+      "frac": 0.43,
       "serie": [
         1.0,
         0.9761,
@@ -875,7 +875,7 @@
         "casos": 276
       },
       "mw_total": 581,
-      "other": 1740
+      "other": 1350
     },
     "otras_sombra": {
       "nueva": 188,
@@ -892,25 +892,25 @@
     },
     "prediccion_foto": {
       "dias_critica": null,
-      "cota_3d": 2131.34,
-      "cota_5d": 2135.92
+      "cota_3d": 2131.41,
+      "cota_5d": 2136.02
     },
     "memoria": [
-      -4.26,
-      -4.59,
-      -14.01,
+      -4.62,
+      -6.11,
+      -16.64,
       -40.0,
       -40.0,
-      -28.79,
-      -18.32,
-      -20.55,
-      -24.94,
-      -26.19,
-      -24.99,
-      -27.54,
-      -37.22,
-      -35.81,
-      -25.77,
+      -28.8,
+      -18.33,
+      -20.51,
+      -25.03,
+      -26.18,
+      -24.95,
+      -27.55,
+      -37.55,
+      -39.01,
+      -15.08,
       25.0,
       23.83,
       15.81,
@@ -2369,11 +2369,11 @@
     "qCoca": 224,
     "wPaute": "auto",
     "wCoca": "auto",
-    "dBase": 4800,
+    "dBase": 4410,
     "tCosta": 30.5,
     "cut": 300,
     "imp": 5,
     "therm": 1280,
-    "other": 1740
+    "other": 1350
   }
 }
