@@ -1,5 +1,5 @@
 {
-  "fecha_reporte": "VIERNES 25 DIC 2026 (09h18)",
+  "fecha_reporte": "VIERNES 25 DIC 2026 (09h54)",
   "cota_mazar": 2129.5,
   "caida_24h": -0.87,
   "caudal_mazar": 54.0,
@@ -14,7 +14,7 @@
   "paute_7d_mw": 570,
   "fisica_periodo": "2026-12-15 a 2026-12-24",
   "hm3_por_metro": 6.91,
-  "demanda_atendida_mw": 4371,
+  "demanda_atendida_mw": 4349,
   "coca_codo_mw": 1120,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1290,
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-25T09:12-05:00",
+    "datos_de": "2026-12-25T09:51-05:00",
     "cota_hora": "2026-12-25T09:00:00-05:00"
   },
   "modelo": {
@@ -193,13 +193,13 @@
     "amaluzaRitmo": 0.0,
     "amaluzaVolumen": 14.43,
     "deltaDia": [
-      -81.5,
-      43.6,
-      54.9,
-      5.8,
-      18.5,
-      0.9,
-      -42.2
+      -81.3,
+      43.8,
+      54.0,
+      6.0,
+      18.6,
+      1.1,
+      -42.1
     ],
     "deltaDia_fuente": "demanda nacional (Cenace, días sin cortes ni feriados) × parte de Paute",
     "cutDias": [
@@ -745,10 +745,10 @@
     "serie_fecha": "2026-12-25",
     "ccs_paro": {
       "dia": "2026-12-25",
-      "horas": 9.5,
-      "real_mw": 1038,
+      "horas": 10.0,
+      "real_mw": 1046,
       "posible_mw": 1120,
-      "fraccion": 0.927,
+      "fraccion": 0.934,
       "paro": false
     },
     "ccs_crecida": {
@@ -896,21 +896,21 @@
       "cota_5d": 2135.87
     },
     "memoria": [
-      -4.72,
-      -5.83,
+      -4.66,
+      -5.89,
       -18.72,
       -40.0,
       -40.0,
       -33.35,
       -19.6,
-      -22.56,
+      -22.55,
       -28.59,
       -29.93,
-      -27.99,
-      -29.85,
+      -27.98,
+      -29.94,
       -40.0,
       -40.0,
-      -31.06,
+      -31.15,
       28.43,
       27.72,
       18.67,
