@@ -1,12 +1,12 @@
 {
-  "fecha_reporte": "SÁBADO 26 DIC 2026 (01h09)",
-  "cota_mazar": 2129.32,
-  "caida_24h": -0.39,
+  "fecha_reporte": "SÁBADO 26 DIC 2026 (01h20)",
+  "cota_mazar": 2129.36,
+  "caida_24h": -0.4,
   "caudal_mazar": 50.0,
-  "caudal_coca": 225.0,
+  "caudal_coca": 224.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 31.5,
-  "demanda_base_mw": 4403,
+  "demanda_base_mw": 4393,
   "cortes_mw": 0,
   "cota_amaluza": 1987.45,
   "cota_sopladora": 1314.79,
@@ -15,11 +15,11 @@
   "fisica_periodo": "2026-12-16 a 2026-12-25",
   "hm3_por_metro": 6.88,
   "demanda_atendida_mw": 3949,
-  "coca_codo_mw": 1125,
+  "coca_codo_mw": 1120,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
-  "termica_mw": 1220,
+  "termica_mw": 1210,
   "otras_hidro_mw": 1740,
-  "generacion_firme_mw": 2960,
+  "generacion_firme_mw": 2950,
   "cenace_ok": false,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
@@ -33,8 +33,8 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-26T00:59-05:00",
-    "cota_hora": "2026-12-26T00:00:00-05:00"
+    "datos_de": "2026-12-26T01:12-05:00",
+    "cota_hora": "2026-12-26T01:00:00-05:00"
   },
   "modelo": {
     "curva_mazar": {
@@ -191,7 +191,7 @@
     },
     "amaluzaCota": 1987.45,
     "amaluzaRitmo": 0.0,
-    "amaluzaVolumen": 17.63,
+    "amaluzaVolumen": 17.64,
     "deltaDia": [
       -82.5,
       43.0,
@@ -497,7 +497,7 @@
         "3": {
           "n": 546,
           "error_medio": 238.2,
-          "sesgo": -23.3
+          "sesgo": -23.2
         }
       },
       "nota": "el Coca real va -1.3 %/día frente a GloFAS; se corrige -0.9 %/día (con 21 días)"
@@ -692,30 +692,30 @@
       0.8897
     ],
     "coca_rio": {
-      "q24": 262.3,
-      "mw24": 1195,
+      "q24": 260.1,
+      "mw24": 1193,
       "k": 5.25,
       "e": 21.0,
       "tope": 1200.0,
-      "ahora": 243.5,
-      "q72": 389.8,
+      "ahora": 240.0,
+      "q72": 380.3,
       "mediana7": 487.0,
       "crecida": false,
       "mw_1d": 1200,
       "mw_3d": 1200,
       "mw_7d": 1200,
       "q_dias": [
-        262.3,
-        334.4,
-        401.1,
-        429.5,
-        449.6,
-        441.2,
-        446.3,
-        452.1,
-        453.3,
-        466.5,
-        468.1,
+        260.1,
+        332.6,
+        400.4,
+        428.9,
+        449.2,
+        440.7,
+        445.9,
+        451.8,
+        453.0,
+        466.1,
+        467.4,
         516.9,
         455.2,
         418.7,
@@ -743,8 +743,8 @@
       "dia": "2026-12-25",
       "horas": 23.5,
       "real_mw": 1137,
-      "posible_mw": 1125,
-      "fraccion": 1.011,
+      "posible_mw": 1120,
+      "fraccion": 1.015,
       "paro": false
     },
     "ccs_crecida": {
@@ -888,55 +888,55 @@
     },
     "prediccion_foto": {
       "dias_critica": null,
-      "cota_3d": 2131.97,
-      "cota_5d": 2135.64
+      "cota_3d": 2131.99,
+      "cota_5d": 2135.65
     },
     "memoria": [
-      -4.45,
-      -22.84,
-      -34.31,
-      -19.62,
-      19.19,
-      23.35,
-      11.82,
-      -2.99,
-      -5.07,
-      6.7,
-      12.99,
-      6.58,
-      0.07,
-      -2.61,
-      -5.99,
-      -9.99,
-      -0.05,
-      -4.32,
-      -7.41,
-      -4.81,
-      -10.95,
-      -13.71,
-      -15.93,
-      -5.1,
-      -10.76,
-      -17.15,
-      -17.53,
-      -13.9,
-      11.87,
-      11.67,
-      10.63,
-      7.91,
-      9.79,
-      11.42,
-      7.62,
-      7.11,
-      7.75,
-      6.62,
-      4.99,
-      2.59,
-      1.92,
-      1.51,
-      1.41,
-      1.52,
-      0.99,
+      -3.9,
+      -20.46,
+      -30.11,
+      -16.16,
+      18.58,
+      21.59,
+      10.88,
+      -2.66,
+      -4.51,
+      6.04,
+      11.62,
+      5.53,
+      -0.44,
+      -2.74,
+      -6.0,
+      -9.09,
+      -0.16,
+      -3.78,
+      -6.57,
+      -4.06,
+      -9.85,
+      -12.47,
+      -14.5,
+      -4.59,
+      -9.86,
+      -15.8,
+      -16.28,
+      -17.44,
+      11.24,
+      11.08,
+      9.95,
+      7.57,
+      9.4,
+      10.67,
+      7.13,
+      6.71,
+      7.24,
+      6.09,
+      4.61,
+      2.33,
+      1.75,
+      1.4,
+      1.32,
+      1.39,
+      0.88,
       0.0,
       0.0,
       0.0,
@@ -959,8 +959,8 @@
       "nota": "promedio ponderado de las 48 corridas de las últimas 48 h (antigüedad y acierto), cada una anclada a su cota"
     },
     "laboratorio": {
-      "actualizado": "2026-12-26T00:00-05:00",
-      "titular_1d_m": 0.865,
+      "actualizado": "2026-12-26T01:00-05:00",
+      "titular_1d_m": 0.869,
       "candidatos": {
         "coca_rio_real": {
           "estado": "empate",
@@ -1059,7 +1059,7 @@
         },
         "sesgo_reciente_7d": {
           "estado": "retirado",
-          "mejora_1d": -0.076,
+          "mejora_1d": -0.183,
           "dias": 1
         },
         "demanda_real_y_sesgo50": {
@@ -1094,22 +1094,22 @@
         },
         "ccs_por_regimen": {
           "estado": "retirado",
-          "mejora_1d": 0.002,
+          "mejora_1d": 0.003,
           "dias": 1
         },
         "tend_mitad_coca_dia2": {
           "estado": "empeora a largo plazo",
-          "mejora_1d": 0.107,
+          "mejora_1d": 0.109,
           "dias": 8
         },
         "patron_hist_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.03,
+          "mejora_1d": 0.029,
           "dias": 8
         },
         "pht_mitad_coca_dia2": {
           "estado": "listo",
-          "mejora_1d": 0.121,
+          "mejora_1d": 0.122,
           "dias": 8
         },
         "otras_hidro_rios": {
@@ -1119,7 +1119,7 @@
         },
         "sin_autoajuste_coca_real": {
           "estado": "empate",
-          "mejora_1d": 0.006,
+          "mejora_1d": 0.005,
           "dias": 8
         },
         "recesion_paute_piso": {
@@ -1134,7 +1134,7 @@
         },
         "reparto_y_recesion": {
           "estado": "retirado",
-          "mejora_1d": -0.238,
+          "mejora_1d": -0.241,
           "dias": 4
         },
         "demanda_tmax_lluvia30": {
@@ -1164,7 +1164,7 @@
         },
         "cenace_filo_semana": {
           "estado": "empate",
-          "mejora_1d": 0.012,
+          "mejora_1d": 0.014,
           "dias": 8
         },
         "cenace_filo_ultimo": {
@@ -1194,7 +1194,7 @@
         },
         "balance_3_laborales": {
           "estado": "pierde",
-          "mejora_1d": -0.163,
+          "mejora_1d": -0.164,
           "dias": 8
         },
         "mazar_noche_dia0": {
@@ -1214,7 +1214,7 @@
         },
         "coca_mitad_autoajuste_comp_largo": {
           "estado": "empate",
-          "mejora_1d": 0.006,
+          "mejora_1d": 0.005,
           "dias": 8
         },
         "agua_paute_con_viento": {
@@ -1244,7 +1244,7 @@
         },
         "sin_autoajuste_coca_mitad": {
           "estado": "empate",
-          "mejora_1d": 0.006,
+          "mejora_1d": 0.005,
           "dias": 8
         },
         "sin_autoajuste_coca_real_sesgo50_dia3": {
@@ -1274,7 +1274,7 @@
         },
         "mazar_media_2d_eta": {
           "estado": "empate",
-          "mejora_1d": 0.018,
+          "mejora_1d": 0.017,
           "dias": 8
         },
         "domingo_mazar_minimo": {
@@ -1314,7 +1314,7 @@
         },
         "lideres_4": {
           "estado": "pierde",
-          "mejora_1d": -0.576,
+          "mejora_1d": -0.587,
           "dias": 8
         },
         "autoajuste_acotado_1_sesgo50_largo": {
@@ -1349,7 +1349,7 @@
         },
         "lideres_autoajuste_largo": {
           "estado": "pierde",
-          "mejora_1d": -0.576,
+          "mejora_1d": -0.587,
           "dias": 8
         },
         "puente_sabado_domingo": {
@@ -1359,7 +1359,7 @@
         },
         "mazar_media_2d_eta_media": {
           "estado": "empate",
-          "mejora_1d": -0.016,
+          "mejora_1d": -0.017,
           "dias": 8
         },
         "media2d_eta_autoajuste_largo": {
@@ -1469,7 +1469,7 @@
         },
         "sin_autoajuste_coca_desde_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.006,
+          "mejora_1d": 0.005,
           "dias": 8
         },
         "memoria_mitad_coca_dia2": {
@@ -1504,7 +1504,7 @@
         },
         "semana_mazar_coca_medida": {
           "estado": "retirado",
-          "mejora_1d": 0.011,
+          "mejora_1d": 0.002,
           "dias": 2
         },
         "embalse_area045": {
@@ -1519,7 +1519,7 @@
         },
         "temporada_nino_paute_70": {
           "estado": "retirado",
-          "mejora_1d": -0.141,
+          "mejora_1d": -0.143,
           "dias": 5
         },
         "cuota_mazar_24h_cerca_critica": {
@@ -1534,17 +1534,17 @@
         },
         "temporada_nino_coca_dic": {
           "estado": "retirado",
-          "mejora_1d": -0.51,
+          "mejora_1d": -0.513,
           "dias": 5
         },
         "reparto_amaluza_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.066,
+          "mejora_1d": 0.068,
           "dias": 8
         },
         "reparto_amaluza_patron_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.097,
+          "mejora_1d": 0.098,
           "dias": 8
         },
         "piso_complejo_paute": {
@@ -1554,7 +1554,7 @@
         },
         "filo_coca_subida_medida": {
           "estado": "retirado",
-          "mejora_1d": -1.138,
+          "mejora_1d": -1.277,
           "dias": 1
         },
         "memoria_signo_alterno": {
@@ -1569,12 +1569,12 @@
         },
         "memoria_25_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.015,
+          "mejora_1d": 0.014,
           "dias": 8
         },
         "sin_mem_sin_auto_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.008,
+          "mejora_1d": 0.007,
           "dias": 8
         },
         "sin_mem_coca_real": {
@@ -1589,7 +1589,7 @@
         },
         "luis_20261202_descuento": {
           "estado": "retirado",
-          "mejora_1d": -0.077,
+          "mejora_1d": -0.078,
           "dias": 4
         },
         "techo_complejo_paute": {
@@ -1599,7 +1599,7 @@
         },
         "anterior": {
           "estado": "empate",
-          "mejora_1d": 0.019,
+          "mejora_1d": 0.018,
           "dias": 8
         },
         "conversion_cota_baja": {
@@ -1624,12 +1624,12 @@
         },
         "patron_original": {
           "estado": "empate",
-          "mejora_1d": 0.028,
+          "mejora_1d": 0.027,
           "dias": 8
         },
         "sin_mem_patron_orig": {
           "estado": "empate",
-          "mejora_1d": 0.02,
+          "mejora_1d": 0.019,
           "dias": 8
         },
         "memoria_mitad_paute_descuento_largo": {
@@ -1654,7 +1654,7 @@
         },
         "finde_mazar_minimo_caudal_alto": {
           "estado": "empate",
-          "mejora_1d": 0.029,
+          "mejora_1d": 0.026,
           "dias": 8
         },
         "mazar_rearranque_por_subida": {
@@ -1669,12 +1669,12 @@
         },
         "sin_mem_paute_obs": {
           "estado": "empate",
-          "mejora_1d": 0.006,
+          "mejora_1d": 0.005,
           "dias": 8
         },
         "mem_25_patron_orig": {
           "estado": "empate",
-          "mejora_1d": 0.042,
+          "mejora_1d": 0.04,
           "dias": 8
         },
         "paute_descuento_largo": {
@@ -1689,7 +1689,7 @@
         },
         "patron_orig_otras_tope_105": {
           "estado": "empate",
-          "mejora_1d": 0.026,
+          "mejora_1d": 0.025,
           "dias": 8
         },
         "recesion_humeda_lluvia": {
@@ -1709,7 +1709,7 @@
         },
         "mem_25_coca_mitad": {
           "estado": "empate",
-          "mejora_1d": 0.005,
+          "mejora_1d": 0.004,
           "dias": 8
         },
         "sin_mem_paute_subida_mitad_coca_tope": {
@@ -1769,7 +1769,7 @@
         },
         "sin_mem_paute_obs_5d": {
           "estado": "empate",
-          "mejora_1d": 0.069,
+          "mejora_1d": 0.068,
           "dias": 7
         },
         "coca_desvio_mitad_desde_dia2": {
@@ -1789,7 +1789,7 @@
         },
         "paute_obs_cuenca_mojada": {
           "estado": "empate",
-          "mejora_1d": -0.004,
+          "mejora_1d": -0.003,
           "dias": 7
         },
         "otras_residuo_cenace_3d": {
@@ -1814,7 +1814,7 @@
         },
         "paso_medio_paute_mazar": {
           "estado": "empate",
-          "mejora_1d": 0.068,
+          "mejora_1d": 0.072,
           "dias": 8
         },
         "paute_bajada_mitad_desde_dia3": {
@@ -1824,12 +1824,12 @@
         },
         "otras_ayer_cerrado": {
           "estado": "empate",
-          "mejora_1d": 0.009,
+          "mejora_1d": 0.011,
           "dias": 8
         },
         "otras_24h_rodante": {
           "estado": "empate",
-          "mejora_1d": 0.017,
+          "mejora_1d": 0.018,
           "dias": 8
         },
         "mazar_bloque_fijo": {
@@ -1839,17 +1839,17 @@
         },
         "domingo_agua_alta": {
           "estado": "empate",
-          "mejora_1d": -0.097,
+          "mejora_1d": -0.096,
           "dias": 8
         },
         "finde_agua_alta": {
           "estado": "pierde",
-          "mejora_1d": -0.104,
+          "mejora_1d": -0.103,
           "dias": 8
         },
         "balance3_pht_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": 0.009,
+          "mejora_1d": 0.011,
           "dias": 8
         },
         "rebote_seco_dia0": {
@@ -1859,7 +1859,7 @@
         },
         "balance3_tend_coca_dia2": {
           "estado": "empate",
-          "mejora_1d": -0.01,
+          "mejora_1d": -0.008,
           "dias": 8
         },
         "eficiencia_mazar_076": {
@@ -1874,7 +1874,7 @@
         },
         "reparto_patron_coca2_sin_auto": {
           "estado": "midiendo",
-          "mejora_1d": 0.04,
+          "mejora_1d": 0.039,
           "dias": 6
         },
         "repunte_lluvia_piso_entrada": {
@@ -1889,12 +1889,12 @@
         },
         "otras24_sab4": {
           "estado": "midiendo",
-          "mejora_1d": 0.013,
+          "mejora_1d": 0.016,
           "dias": 4
         },
         "sab4_sin_mem_pobs5": {
           "estado": "midiendo",
-          "mejora_1d": 0.07,
+          "mejora_1d": 0.069,
           "dias": 3
         },
         "sin_paro_hoy": {
@@ -1936,8 +1936,8 @@
           "promedio_fechas": 59.5
         },
         "corridas": 48,
-        "peso_ultima": 0.058,
-        "corregidas_por_cortes": 23,
+        "peso_ultima": 0.057,
+        "corregidas_por_cortes": 22,
         "nota": "fecha en que la trayectoria promedio ponderada de las corridas de las últimas 48 h (antigüedad y acierto) cruza la cota; el rango sale de las fechas de cada corrida"
       },
       "dias_critica": null,
@@ -1950,7 +1950,7 @@
       "minimo_critica": null,
       "sin_lluvia": {
         "qin": 50,
-        "qout": 20,
+        "qout": 21,
         "dias_critica": null,
         "dias_parada": null
       }
@@ -1994,81 +1994,71 @@
     "aciertos": {
       "por_horizonte": {
         "1": {
-          "n": 1332,
+          "n": 1333,
           "dias": 70,
           "error_medio_m": 0.47,
           "sesgo_m": -0.0
         },
         "2": {
-          "n": 1305,
+          "n": 1306,
           "dias": 69,
           "error_medio_m": 0.81,
           "sesgo_m": -0.08
         },
         "3": {
-          "n": 1284,
+          "n": 1285,
           "dias": 68,
           "error_medio_m": 1.11,
           "sesgo_m": -0.26
         },
         "5": {
-          "n": 1235,
+          "n": 1236,
           "dias": 66,
           "error_medio_m": 1.82,
-          "sesgo_m": -0.72
+          "sesgo_m": -0.71
         },
         "7": {
-          "n": 1196,
+          "n": 1197,
           "dias": 64,
           "error_medio_m": 2.92,
           "sesgo_m": -1.13
         },
         "10": {
-          "n": 1126,
+          "n": 1127,
           "dias": 61,
           "error_medio_m": 4.51,
           "sesgo_m": -1.44
         },
         "14": {
-          "n": 1036,
+          "n": 1037,
           "dias": 57,
-          "error_medio_m": 5.81,
+          "error_medio_m": 5.8,
           "sesgo_m": -2.38
         },
         "20": {
-          "n": 842,
+          "n": 843,
           "dias": 47,
-          "error_medio_m": 5.87,
+          "error_medio_m": 5.88,
           "sesgo_m": -4.42
         },
         "30": {
-          "n": 620,
+          "n": 621,
           "dias": 37,
-          "error_medio_m": 6.48,
-          "sesgo_m": -6.04
+          "error_medio_m": 6.49,
+          "sesgo_m": -6.05
         }
       },
       "ultimo_1d": {
-        "pred_ts": "2026-12-25T00:00-05:00",
+        "pred_ts": "2026-12-25T01:00-05:00",
         "h": 1,
-        "obj_ts": "2026-12-26T00:00-05:00",
-        "cota0": 2129.78,
-        "pred": 2130.17,
-        "real": 2129.32,
-        "err": 0.85,
+        "obj_ts": "2026-12-26T01:00-05:00",
+        "cota0": 2129.75,
+        "pred": 2130.14,
+        "real": 2129.36,
+        "err": 0.78,
         "origen": "robot"
       },
       "recientes_1d": [
-        {
-          "pred_ts": "2026-12-24T17:00-05:00",
-          "h": 1,
-          "obj_ts": "2026-12-25T17:00-05:00",
-          "cota0": 2130.03,
-          "pred": 2130.49,
-          "real": 2129.45,
-          "err": 1.04,
-          "origen": "robot"
-        },
         {
           "pred_ts": "2026-12-24T18:00-05:00",
           "h": 1,
@@ -2138,71 +2128,81 @@
           "real": 2129.32,
           "err": 0.85,
           "origen": "robot"
+        },
+        {
+          "pred_ts": "2026-12-25T01:00-05:00",
+          "h": 1,
+          "obj_ts": "2026-12-26T01:00-05:00",
+          "cota0": 2129.75,
+          "pred": 2130.14,
+          "real": 2129.36,
+          "err": 0.78,
+          "origen": "robot"
         }
       ],
       "semana": {
         "1": {
-          "n": 137,
+          "n": 138,
           "mediana_m": 1.0,
           "p90_m": 1.58,
           "error_medio_m": 0.93,
           "persistencia_m": 0.88
         },
         "2": {
-          "n": 135,
-          "mediana_m": 1.84,
+          "n": 136,
+          "mediana_m": 1.96,
           "p90_m": 2.92,
-          "error_medio_m": 1.75,
+          "error_medio_m": 1.76,
           "persistencia_m": 1.52
         },
         "3": {
-          "n": 133,
+          "n": 134,
           "mediana_m": 2.26,
-          "p90_m": 4.0,
-          "error_medio_m": 2.31,
-          "persistencia_m": 1.85
+          "p90_m": 4.01,
+          "error_medio_m": 2.32,
+          "persistencia_m": 1.84
         },
         "5": {
-          "n": 134,
+          "n": 135,
           "mediana_m": 3.33,
           "p90_m": 5.44,
           "error_medio_m": 3.17,
-          "persistencia_m": 2.34
+          "persistencia_m": 2.33
         },
         "7": {
-          "n": 138,
-          "mediana_m": 4.35,
+          "n": 139,
+          "mediana_m": 4.34,
           "p90_m": 5.82,
           "error_medio_m": 3.48,
-          "persistencia_m": 2.01
+          "persistencia_m": 2.02
         },
         "10": {
-          "n": 142,
+          "n": 143,
           "mediana_m": 3.21,
           "p90_m": 5.19,
-          "error_medio_m": 3.16,
+          "error_medio_m": 3.17,
           "persistencia_m": 1.03
         },
         "14": {
-          "n": 144,
+          "n": 145,
           "mediana_m": 1.05,
           "p90_m": 4.87,
-          "error_medio_m": 1.89,
-          "persistencia_m": 4.5
+          "error_medio_m": 1.9,
+          "persistencia_m": 4.48
         },
         "20": {
-          "n": 129,
+          "n": 130,
           "mediana_m": 13.56,
           "p90_m": 15.35,
-          "error_medio_m": 13.28,
-          "persistencia_m": 12.69
+          "error_medio_m": 13.26,
+          "persistencia_m": 12.66
         },
         "30": {
-          "n": 141,
-          "mediana_m": 9.93,
+          "n": 142,
+          "mediana_m": 10.25,
           "p90_m": 15.41,
-          "error_medio_m": 8.44,
-          "persistencia_m": 10.44
+          "error_medio_m": 8.48,
+          "persistencia_m": 10.45
         }
       },
       "semana_1d": {
@@ -2299,21 +2299,21 @@
           },
           {
             "dia": "2026-12-26",
-            "n": 1,
+            "n": 2,
             "n5": 0,
             "n10": 0,
             "mediana_m": 0.85,
             "mejor": {
-              "pred_ts": "2026-12-25T00:00-05:00",
-              "obj_ts": "2026-12-26T00:00-05:00",
-              "pred": 2130.17,
-              "real": 2129.32,
-              "err": 0.85
+              "pred_ts": "2026-12-25T01:00-05:00",
+              "obj_ts": "2026-12-26T01:00-05:00",
+              "pred": 2130.14,
+              "real": 2129.36,
+              "err": 0.78
             },
             "paro_h": 0
           }
         ],
-        "n": 137,
+        "n": 138,
         "n5": 5,
         "n10": 3,
         "hasta": {
@@ -2324,8 +2324,8 @@
           "30": 20,
           "40": 26
         },
-        "sesgo_m": 0.272,
-        "direccion": 0.496,
+        "sesgo_m": 0.275,
+        "direccion": 0.493,
         "mediana_m": 1.0,
         "p90_m": 1.58,
         "error_medio_m": 0.93,
@@ -2342,14 +2342,14 @@
   },
   "hoy_mazar": {
     "qMazar": 50,
-    "qCoca": 225,
+    "qCoca": 224,
     "wPaute": "auto",
     "wCoca": "auto",
-    "dBase": 4600,
+    "dBase": 4590,
     "tCosta": 31.5,
     "cut": 300,
     "imp": 5,
-    "therm": 1220,
+    "therm": 1210,
     "other": 1740
   }
 }
