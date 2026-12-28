@@ -1,15 +1,15 @@
 {
-  "fecha_reporte": "LUNES 28 DIC 2026 (14h04)",
+  "fecha_reporte": "LUNES 28 DIC 2026 (14h10)",
   "cota_mazar": 2131.1,
-  "caida_24h": 0.57,
+  "caida_24h": 0.52,
   "caudal_mazar": 49.0,
   "caudal_coca": 218.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 33.0,
-  "demanda_base_mw": 4265,
+  "demanda_base_mw": 4275,
   "cortes_mw": 0,
-  "cota_amaluza": 1985.28,
-  "cota_sopladora": 1315.73,
+  "cota_amaluza": 1985.36,
+  "cota_sopladora": 1315.3,
   "k_mw_por_m3s": 12.6,
   "paute_7d_mw": 449,
   "fisica_periodo": "2026-12-18 a 2026-12-27",
@@ -18,8 +18,8 @@
   "coca_codo_mw": 1090,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1300,
-  "otras_hidro_mw": 1600,
-  "generacion_firme_mw": 2900,
+  "otras_hidro_mw": 1610,
+  "generacion_firme_mw": 2910,
   "cenace_ok": true,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-28T13:56-05:00",
+    "datos_de": "2026-12-28T14:01-05:00",
     "cota_hora": "2026-12-28T13:00:00-05:00"
   },
   "modelo": {
@@ -741,10 +741,10 @@
     "serie_fecha": "2026-12-28",
     "ccs_paro": {
       "dia": "2026-12-28",
-      "horas": 14.0,
-      "real_mw": 1066,
+      "horas": 14.5,
+      "real_mw": 1064,
       "posible_mw": 1090,
-      "fraccion": 0.978,
+      "fraccion": 0.976,
       "paro": false
     },
     "ccs_crecida": {
@@ -786,7 +786,7 @@
       "previsto": []
     },
     "otrasRios": {
-      "frac": 0.291,
+      "frac": 0.289,
       "serie": [
         1.0,
         1.0225,
@@ -871,7 +871,7 @@
         "casos": 273
       },
       "mw_total": 465,
-      "other": 1600
+      "other": 1610
     },
     "otras_sombra": {
       "nueva": 196,
@@ -906,26 +906,26 @@
       -0.82,
       -13.75,
       -22.41,
-      -15.08,
-      -3.46,
-      1.36,
-      3.2,
-      1.27,
-      -0.32,
-      -2.82,
-      -0.2,
-      0.11,
-      -2.82,
-      -2.55,
-      -4.68,
-      -7.91,
-      -10.32,
-      -4.87,
-      -3.49,
-      -8.84,
-      -12.92,
-      -21.64,
-      -6.22,
+      -14.99,
+      -3.2,
+      1.54,
+      3.38,
+      1.45,
+      -0.14,
+      -2.64,
+      -0.02,
+      0.21,
+      -2.54,
+      -2.45,
+      -4.49,
+      -7.72,
+      -10.12,
+      -4.78,
+      -3.21,
+      -8.74,
+      -12.82,
+      -21.44,
+      -9.48,
       4.94,
       4.14,
       3.08,
@@ -2330,11 +2330,11 @@
     "qCoca": 218,
     "wPaute": "auto",
     "wCoca": "auto",
-    "dBase": 4460,
+    "dBase": 4470,
     "tCosta": 33.0,
     "cut": 300,
     "imp": 5,
     "therm": 1300,
-    "other": 1600
+    "other": 1610
   }
 }
