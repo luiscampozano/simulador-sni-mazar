@@ -1,5 +1,5 @@
 {
-  "fecha_reporte": "MARTES 29 DIC 2026 (06h21)",
+  "fecha_reporte": "MARTES 29 DIC 2026 (07h07)",
   "cota_mazar": 2131.14,
   "caida_24h": 0.04,
   "caudal_mazar": 54.0,
@@ -8,13 +8,13 @@
   "temp_costa_c": 28.5,
   "demanda_base_mw": 4320,
   "cortes_mw": 0,
-  "cota_amaluza": 1985.57,
+  "cota_amaluza": 1985.58,
   "cota_sopladora": 1314.9,
   "k_mw_por_m3s": 12.77,
   "paute_7d_mw": 481,
   "fisica_periodo": "2026-12-19 a 2026-12-28",
   "hm3_por_metro": 7.27,
-  "demanda_atendida_mw": 4307,
+  "demanda_atendida_mw": 4316,
   "coca_codo_mw": 1055,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1260,
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2026-12-29T06:12-05:00",
+    "datos_de": "2026-12-29T06:57-05:00",
     "cota_hora": "2026-12-29T06:00:00-05:00"
   },
   "modelo": {
@@ -692,20 +692,20 @@
       0.8613
     ],
     "coca_rio": {
-      "q24": 231.5,
-      "mw24": 1105,
+      "q24": 231.0,
+      "mw24": 1102,
       "k": 5.25,
       "e": 21.0,
       "tope": 1200.0,
       "ahora": 219.0,
-      "q72": 236.0,
+      "q72": 235.8,
       "mediana7": 253.0,
       "crecida": false,
       "mw_1d": 1153,
       "mw_3d": 1200,
       "mw_7d": 1200,
       "q_dias": [
-        231.5,
+        231.0,
         240.6,
         251.2,
         250.6,
@@ -741,10 +741,10 @@
     "serie_fecha": "2026-12-29",
     "ccs_paro": {
       "dia": "2026-12-29",
-      "horas": 6.5,
-      "real_mw": 935,
+      "horas": 7.0,
+      "real_mw": 925,
       "posible_mw": 1055,
-      "fraccion": 0.886,
+      "fraccion": 0.877,
       "paro": false
     },
     "ccs_crecida": {
