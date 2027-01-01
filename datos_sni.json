@@ -1,20 +1,20 @@
 {
-  "fecha_reporte": "VIERNES 01 ENE 2027 (17h21)",
+  "fecha_reporte": "VIERNES 01 ENE 2027 (18h27)",
   "cota_mazar": 2130.42,
-  "caida_24h": 0.19,
+  "caida_24h": 0.27,
   "caudal_mazar": 42.0,
   "caudal_coca": 170.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 31.5,
   "demanda_base_mw": 4193,
   "cortes_mw": 0,
-  "cota_amaluza": 1988.16,
-  "cota_sopladora": 1314.96,
+  "cota_amaluza": 1988.15,
+  "cota_sopladora": 1314.82,
   "k_mw_por_m3s": 8.87,
   "paute_7d_mw": 512,
   "fisica_periodo": "2026-12-22 a 2026-12-31",
   "hm3_por_metro": 7.11,
-  "demanda_atendida_mw": 3873,
+  "demanda_atendida_mw": 3841,
   "coca_codo_mw": 850,
   "caudal_coca_fuente": "Cenace (generación medida de Coca Codo)",
   "termica_mw": 1220,
@@ -33,7 +33,7 @@
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
-    "datos_de": "2027-01-01T17:12-05:00",
+    "datos_de": "2027-01-01T18:13-05:00",
     "cota_hora": "2027-01-01T17:00:00-05:00"
   },
   "modelo": {
@@ -741,10 +741,10 @@
     "serie_fecha": "2027-01-01",
     "ccs_paro": {
       "dia": "2027-01-01",
-      "horas": 17.5,
-      "real_mw": 139,
+      "horas": 18.5,
+      "real_mw": 184,
       "posible_mw": 850,
-      "fraccion": 0.163,
+      "fraccion": 0.216,
       "paro": false,
       "recuperado": {
         "horas": [
