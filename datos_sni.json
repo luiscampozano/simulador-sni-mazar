@@ -1,15 +1,15 @@
 {
-  "fecha_reporte": "VIERNES 01 ENE 2027 (23h15)",
+  "fecha_reporte": "SÁBADO 02 ENE 2027 (00h25)",
   "cota_mazar": 2130.54,
-  "caida_24h": 0.64,
+  "caida_24h": 0.6,
   "caudal_mazar": 41.0,
   "caudal_coca": 186.0,
   "importacion_colombia_mw": 5,
   "temp_costa_c": 32.5,
   "demanda_base_mw": 4144,
   "cortes_mw": 0,
-  "cota_amaluza": 1988.1,
-  "cota_sopladora": 1314.5,
+  "cota_amaluza": 1988.09,
+  "cota_sopladora": 1314.72,
   "k_mw_por_m3s": 8.87,
   "paute_7d_mw": 512,
   "fisica_periodo": "2026-12-22 a 2026-12-31",
@@ -20,16 +20,16 @@
   "termica_mw": 1220,
   "otras_hidro_mw": 1610,
   "generacion_firme_mw": 2830,
-  "cenace_ok": true,
+  "cenace_ok": false,
   "lluvia_paute": "auto",
   "lluvia_paute_mm": {
-    "ultimos_7d": 77,
-    "proximos_7d": 61
+    "ultimos_7d": 92,
+    "proximos_7d": 42
   },
   "lluvia_coca": "auto",
   "lluvia_coca_mm": {
-    "ultimos_7d": 96,
-    "proximos_7d": 110
+    "ultimos_7d": 129,
+    "proximos_7d": 93
   },
   "sincronizado_con": {
     "simulador": "Mazar y generación (luiscampozano/simulador-mazar)",
